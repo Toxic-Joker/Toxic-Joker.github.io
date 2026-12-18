@@ -131,6 +131,21 @@
       <article class="card">
         <div class="card-head">
           <span class="card-flag" data-i18n="project.flag.side">SIDE PROJECT</span>
+          <h3><a href="https://github.com/Toxic-Joker/tiktok-wrapped" target="_blank" rel="noopener">tiktok-wrapped</a></h3>
+        </div>
+        <p data-i18n="project.tiktokwrapped.desc">A Wrapped-style recap of your TikTok data export that <strong>never uploads anything</strong>. Drop the JSON export and get an animated story — watch time, prime-time clock, top searches, creator stats — plus a shareable 1080&times;1920 card. All parsing happens in the browser tab, and a strict Content-Security-Policy (<code>connect-src 'none'</code>) makes it impossible for the page to send data anywhere. Original soundtrack generated live with Web Audio. No dependencies, no build.</p>
+        <div class="badges">
+          <span class="badge">JavaScript</span>
+          <span class="badge">Web Audio</span>
+          <span class="badge">Local-first</span>
+        </div>
+        <a class="card-link" href="https://toxic-joker.github.io/tiktok-wrapped/" target="_blank" rel="noopener" data-i18n="common.tryLive">try it live &rarr;</a>
+        <a class="card-link" href="https://github.com/Toxic-Joker/tiktok-wrapped" target="_blank" rel="noopener" data-i18n="common.viewRepo">view repo &rarr;</a>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <span class="card-flag" data-i18n="project.flag.side">SIDE PROJECT</span>
           <h3><a href="https://github.com/Toxic-Joker/MatchRoom" target="_blank" rel="noopener">MatchRoom</a></h3>
         </div>
         <p data-i18n="project.matchroom.desc">Self-hosted, real-time football broadcast overlay system for streamers. Bridges a live data feed to OBS Studio, triggering broadcast-grade graphics — scoreboard, goal/card/sub animations, stats, standings, lineups, penalty shootouts, knockout brackets — from a single control panel. Ships both 16:9 and 9:16 overlay formats.</p>
@@ -147,7 +162,7 @@
           <span class="card-flag" data-i18n="project.flag.side">SIDE PROJECT</span>
           <h3><a href="https://github.com/Toxic-Joker/GridPulse" target="_blank" rel="noopener">GridPulse</a></h3>
         </div>
-        <p data-i18n="project.gridpulse.desc">Self-hosted Formula 1 overlay for watchalong streamers, built on <a href="https://github.com/Toxic-Joker/MatchRoom" target="_blank" rel="noopener">MatchRoom</a>'s same engine. Live timing tower, track radar, overtake/pit/flag moments, and a projected championship, all held back by an anti-spoiler stream delay. Runs on the free F1 live timing feed and free community data — no API key, no account. Built-in rehearsal sessions (race, qualifying, practice) need no network to try.</p>
+        <p data-i18n="project.gridpulse.desc">Self-hosted Formula 1 overlay for watchalong streamers, built on <a href="https://github.com/Toxic-Joker/MatchRoom" target="_blank" rel="noopener">MatchRoom</a>'s same engine. Live timing tower, track radar, overtake/pit/flag moments, and a projected championship, all held back by an anti-spoiler stream delay. Runs on the free F1 live timing feed and free community data — no API key, no account. Ships a portrait overlay for TikTok and Shorts driven by the same control room, and was field-tested against a full race weekend. Built-in rehearsal sessions (race, qualifying, practice) need no network to try.</p>
         <div class="badges">
           <span class="badge">Node.js</span>
           <span class="badge">WebSockets</span>
@@ -192,7 +207,7 @@
     <ul class="about-list">
       <li><span class="bullet">&#129302;</span><span class="about-text" data-i18n="automation.b1">This site — copy, structure, and the interactive background — was designed and built end-to-end through AI pair programming, iterated live rather than hand-coded from scratch.</span></li>
       <li><span class="bullet">&#128296;</span><span class="about-text" data-i18n="automation.b2">Same philosophy as <a href="https://github.com/Toxic-Joker/redteam-ai-framework" target="_blank" rel="noopener">redteam-ai-framework</a>: AI drafts and suggests, deterministic logic and real evidence decide — automation you can trust, not a black box.</span></li>
-      <li><span class="bullet">&#9881;&#65039;</span><span class="about-text" data-i18n="automation.b3">Build custom Claude Code skills and agent tooling to automate work that used to take hours by hand — <a href="https://github.com/Toxic-Joker/security-checkup" target="_blank" rel="noopener">security-checkup</a> is a public one, the rest are below.</span></li>
+      <li><span class="bullet">&#9881;&#65039;</span><span class="about-text" data-i18n="automation.b3">Build custom Claude Code skills and agent tooling to automate work that used to take hours by hand — <a href="https://github.com/Toxic-Joker/security-checkup" target="_blank" rel="noopener">security-checkup</a> and <a href="https://github.com/Toxic-Joker/claude-two-accounts" target="_blank" rel="noopener">claude-two-accounts</a> are public, the rest are below.</span></li>
     </ul>
     <div class="lab-grid">
 
@@ -200,6 +215,12 @@
         <span class="lab-year" data-i18n="automation.lab.public">Tooling &middot; Public</span>
         <span class="lab-name">security-checkup</span>
         <span class="lab-desc" data-i18n="automation.lab.securitycheckup.desc">Read-only security audit skill — PC, projects, and GitHub, scored and prioritized</span>
+      </a>
+
+      <a class="lab" href="https://github.com/Toxic-Joker/claude-two-accounts" target="_blank" rel="noopener">
+        <span class="lab-year" data-i18n="automation.lab.public">Tooling &middot; Public</span>
+        <span class="lab-name">claude-two-accounts</span>
+        <span class="lab-desc" data-i18n="automation.lab.twoaccounts.desc">Run the Claude desktop app on two or more accounts at once, each with its own login and Claude Code setup — Linux &amp; Windows</span>
       </a>
 
       <div class="lab lab-locked">

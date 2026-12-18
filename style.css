@@ -355,3 +355,4 @@ code {
   .lab-grid { grid-template-columns: 1fr; }
   .hero { padding: 44px 16px 30px; }
 }
+.card-link + .card-link { margin-left: 1.2rem; }

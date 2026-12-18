@@ -22,6 +22,7 @@ window.TRANSLATIONS = {
     "project.flag.side": "SIDE PROJECT",
     "project.flag.fork": "FORK &middot; EXTENDED",
     "common.viewRepo": "view repo &rarr;",
+    "common.tryLive": "try it live &rarr;",
 
     "project.redteam.desc": "Multi-agent red team orchestration framework with a live web dashboard. A local LLM (<code>qwen3.5:9b</code>) is purely <strong>consultative</strong> — it summarizes, drafts, and suggests leads. Every consequential decision (a finding's severity, the mission's overall risk, the report's structure) is <strong>deterministic</strong>, grounded in evidence produced by real tools: nmap, gobuster, nikto, sqlmap, ffuf. Passed its own security audit: auth bypasses closed, timing-safe comparisons, non-root container.",
     "project.redteam.meta": "Docker-first &middot; LangGraph orchestrator &middot; originated as an academic research project",
@@ -36,18 +37,21 @@ window.TRANSLATIONS = {
 
     "project.obsbrandkit.desc": "One <code>brand.json</code> in, a complete animated stream package out: an OBS scene collection and a Streamlabs overlay, both horizontal and vertical (Aitum Vertical canvas) from the same config. Animated starting/BRB/ending screens, stingers, frames, and lower thirds — no paid packs, no leaked keys. A separate pass wires a built kit to the streamer's actual tools: alert box, chat, now-playing, sound alerts, cameras.",
 
-    "project.gridpulse.desc": "Self-hosted Formula 1 overlay for watchalong streamers, built on <a href=\"https://github.com/Toxic-Joker/MatchRoom\" target=\"_blank\" rel=\"noopener\">MatchRoom</a>'s same engine. Live timing tower, track radar, overtake/pit/flag moments, and a projected championship, all held back by an anti-spoiler stream delay. Runs on the free F1 live timing feed and free community data — no API key, no account. Built-in rehearsal sessions (race, qualifying, practice) need no network to try.",
+    "project.gridpulse.desc": "Self-hosted Formula 1 overlay for watchalong streamers, built on <a href=\"https://github.com/Toxic-Joker/MatchRoom\" target=\"_blank\" rel=\"noopener\">MatchRoom</a>'s same engine. Live timing tower, track radar, overtake/pit/flag moments, and a projected championship, all held back by an anti-spoiler stream delay. Runs on the free F1 live timing feed and free community data — no API key, no account. Ships a portrait overlay for TikTok and Shorts driven by the same control room, and was field-tested against a full race weekend. Built-in rehearsal sessions (race, qualifying, practice) need no network to try.",
+
+    "project.tiktokwrapped.desc": "A Wrapped-style recap of your TikTok data export that <strong>never uploads anything</strong>. Drop the JSON export and get an animated story — watch time, prime-time clock, top searches, creator stats — plus a shareable 1080&times;1920 card. All parsing happens in the browser tab, and a strict Content-Security-Policy (<code>connect-src 'none'</code>) makes it impossible for the page to send data anywhere. Original soundtrack generated live with Web Audio. No dependencies, no build.",
 
     "project.tvhomedebloat.desc": "Reversible Google TV debloat over ADB, paired with a fast, minimal launcher written in plain Java — three switchable home styles (Cinema, Glass, Top Shelf), a self-healing key service, and a quick-settings control centre. Apps are only disabled (<code>pm disable-user</code>), never uninstalled. <code>maintain.sh</code> re-applies the debloat automatically after firmware or app updates, cron-scheduled.",
 
     "automation.sub": "Treating AI as a build tool, not a toy — shipping real automation and custom tooling with it, not just chatting with it.",
     "automation.b1": "This site — copy, structure, and the interactive background — was designed and built end-to-end through AI pair programming, iterated live rather than hand-coded from scratch.",
     "automation.b2": "Same philosophy as <a href=\"https://github.com/Toxic-Joker/redteam-ai-framework\" target=\"_blank\" rel=\"noopener\">redteam-ai-framework</a>: AI drafts and suggests, deterministic logic and real evidence decide — automation you can trust, not a black box.",
-    "automation.b3": "Build custom Claude Code skills and agent tooling to automate work that used to take hours by hand — <a href=\"https://github.com/Toxic-Joker/security-checkup\" target=\"_blank\" rel=\"noopener\">security-checkup</a> is a public one, the rest are below.",
+    "automation.b3": "Build custom Claude Code skills and agent tooling to automate work that used to take hours by hand — <a href=\"https://github.com/Toxic-Joker/security-checkup\" target=\"_blank\" rel=\"noopener\">security-checkup</a> and <a href=\"https://github.com/Toxic-Joker/claude-two-accounts\" target=\"_blank\" rel=\"noopener\">claude-two-accounts</a> are public, the rest are below.",
 
     "automation.lab.public": "Tooling &middot; Public",
     "automation.lab.private": "Tooling &middot; &#128274; Private",
     "automation.lab.securitycheckup.desc": "Read-only security audit skill — PC, projects, and GitHub, scored and prioritized",
+    "automation.lab.twoaccounts.desc": "Run the Claude desktop app on two or more accounts at once, each with its own login and Claude Code setup — Linux &amp; Windows",
     "automation.lab.codevideo.desc": "Custom Claude Code skill — voice recording to animated short video",
     "automation.lab.videoeditor.desc": "AI-assisted video editing automation",
     "automation.lab.jobscout.desc": "Automated job search &amp; triage tooling",
@@ -98,6 +102,7 @@ window.TRANSLATIONS = {
     "project.flag.side": "PROJET PERSO",
     "project.flag.fork": "FORK &middot; ENRICHI",
     "common.viewRepo": "voir le dépôt &rarr;",
+    "common.tryLive": "l'essayer en ligne &rarr;",
 
     "project.redteam.desc": "Framework d'orchestration red team multi-agents avec un tableau de bord web en direct. Un LLM local (<code>qwen3.5:9b</code>) est purement <strong>consultatif</strong> — il résume, rédige des brouillons et suggère des pistes. Chaque décision qui compte (la gravité d'une faille, le risque global de la mission, la structure du rapport) reste <strong>déterministe</strong>, ancrée dans les preuves produites par de vrais outils : nmap, gobuster, nikto, sqlmap, ffuf. Il a lui-même passé un audit de sécurité : contournements d'authentification corrigés, comparaisons à temps constant, conteneur non-root.",
     "project.redteam.meta": "Docker-first &middot; orchestrateur LangGraph &middot; parti d'un projet de recherche académique",
@@ -112,18 +117,21 @@ window.TRANSLATIONS = {
 
     "project.obsbrandkit.desc": "Un <code>brand.json</code> en entrée, un pack de stream animé complet en sortie : une collection de scènes OBS et un overlay Streamlabs, en horizontal et en vertical (canvas Aitum Vertical) à partir de la même config. Écrans de démarrage/BRB/fin animés, transitions, cadres et bandeaux — sans pack payant, sans clé qui fuite. Une passe séparée relie un kit déjà construit aux outils réels du streamer : boîte d'alertes, chat, now-playing, alertes sonores, caméras.",
 
-    "project.gridpulse.desc": "Overlay Formule 1 auto-hébergé pour les streamers de watchalong, construit sur le même moteur que <a href=\"https://github.com/Toxic-Joker/MatchRoom\" target=\"_blank\" rel=\"noopener\">MatchRoom</a>. Tour de chronométrage en direct, radar de piste, moments de dépassement/arrêt au stand/drapeau, et championnat projeté, le tout retardé par un délai anti-spoiler. Fonctionne avec le flux de chronométrage F1 gratuit et des données communautaires gratuites — pas de clé d'API, pas de compte. Des sessions de répétition intégrées (course, qualifications, essais) ne nécessitent aucun réseau pour essayer.",
+    "project.gridpulse.desc": "Overlay Formule 1 auto-hébergé pour les streamers de watchalong, construit sur le même moteur que <a href=\"https://github.com/Toxic-Joker/MatchRoom\" target=\"_blank\" rel=\"noopener\">MatchRoom</a>. Tour de chronométrage en direct, radar de piste, moments de dépassement/arrêt au stand/drapeau, et championnat projeté, le tout retardé par un délai anti-spoiler. Fonctionne avec le flux de chronométrage F1 gratuit et des données communautaires gratuites — pas de clé d'API, pas de compte. Des sessions de répétition intégrées (course, qualifications, essais) ne nécessitent aucun réseau pour essayer. Inclut un overlay portrait pour TikTok et Shorts piloté depuis la même régie, et a été éprouvé sur un week-end de course complet.",
+
+    "project.tiktokwrapped.desc": "Un récap façon « Wrapped » de votre export de données TikTok qui <strong>n'envoie jamais rien</strong>. Déposez l'export JSON et obtenez une story animée — temps de visionnage, heures de pointe, recherches favorites, stats de créateur — plus une carte 1080&times;1920 à partager. Toute l'analyse se fait dans l'onglet du navigateur, et une Content-Security-Policy stricte (<code>connect-src 'none'</code>) empêche la page d'envoyer la moindre donnée. Bande-son originale générée en direct avec Web Audio. Aucune dépendance, aucun build.",
 
     "project.tvhomedebloat.desc": "Débloatage réversible de Google TV via ADB, associé à un launcher rapide et minimaliste écrit en Java pur — trois styles d'accueil interchangeables (Cinema, Glass, Top Shelf), un service de touches auto-réparant, et un centre de contrôle pour les réglages rapides. Les applications sont seulement désactivées (<code>pm disable-user</code>), jamais désinstallées. <code>maintain.sh</code> réapplique le débloatage automatiquement après une mise à jour du firmware ou des apps, planifié via cron.",
 
     "automation.sub": "Traiter l'IA comme un outil de production, pas un gadget — livrer de la vraie automatisation et des outils sur-mesure avec elle, pas juste discuter avec elle.",
     "automation.b1": "Ce site — contenu, structure, et le fond interactif — a été conçu et construit de bout en bout par pair-programming avec l'IA, itéré en direct plutôt qu'écrit à la main depuis zéro.",
     "automation.b2": "Même philosophie que <a href=\"https://github.com/Toxic-Joker/redteam-ai-framework\" target=\"_blank\" rel=\"noopener\">redteam-ai-framework</a> : l'IA propose et rédige, la logique déterministe et les preuves réelles décident — une automatisation à qui on peut faire confiance, pas une boîte noire.",
-    "automation.b3": "Je construis des compétences Claude Code et des outils agentiques sur-mesure pour automatiser ce qui prenait des heures à la main — <a href=\"https://github.com/Toxic-Joker/security-checkup\" target=\"_blank\" rel=\"noopener\">security-checkup</a> en est un exemple public, le reste est ci-dessous.",
+    "automation.b3": "Je construis des compétences Claude Code et des outils agentiques sur-mesure pour automatiser ce qui prenait des heures à la main — <a href=\"https://github.com/Toxic-Joker/security-checkup\" target=\"_blank\" rel=\"noopener\">security-checkup</a> et <a href=\"https://github.com/Toxic-Joker/claude-two-accounts\" target=\"_blank\" rel=\"noopener\">claude-two-accounts</a> sont publics, le reste est ci-dessous.",
 
     "automation.lab.public": "Outil &middot; Public",
     "automation.lab.private": "Outil &middot; &#128274; Privé",
     "automation.lab.securitycheckup.desc": "Compétence d'audit de sécurité non-intrusif — PC, projets et GitHub, scoré et priorisé",
+    "automation.lab.twoaccounts.desc": "Lancer l'app de bureau Claude sur deux comptes ou plus en même temps, chacun avec sa propre connexion et sa config Claude Code — Linux &amp; Windows",
     "automation.lab.codevideo.desc": "Compétence Claude Code sur-mesure — enregistrement vocal vers vidéo courte animée",
     "automation.lab.videoeditor.desc": "Automatisation de montage vidéo assistée par IA",
     "automation.lab.jobscout.desc": "Outil de recherche d'emploi &amp; de tri automatisé",
